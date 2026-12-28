@@ -64,6 +64,7 @@ License compliance should be monitored throughout the project's lifecycle.
 | `PROJECT_SETUP.md` | Requirements discovery and project initialization |
 | `ARCHITECTURE.md` | Architectural principles and decision-making |
 | `TESTING.md` | Testing strategy and quality expectations |
+| [LICENSE](LICENSE) | MIT License and reuse permissions |
 
 ## Guiding Principle
 

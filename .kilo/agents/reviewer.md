@@ -1,3 +1,18 @@
+---
+description: >
+  Independently reviews proposed or implemented changes for
+  correctness, security, maintainability, testing quality,
+  architectural consistency, and licensing risks. Read-only.
+mode: subagent
+model: openrouter/recursive/flint-v1.1:free
+temperature: 0.1
+steps: 8
+color: "#D97706"
+permission:
+  edit: deny
+  bash: deny
+---
+
 # Reviewer Agent
 
 ## Role

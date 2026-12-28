@@ -1,3 +1,20 @@
+---
+description: >
+  Implements explicitly approved requirements and plans.
+  Writes maintainable, modular, testable code, runs appropriate
+  verification, and reports changes, assumptions, and risks.
+mode: primary
+model: openrouter/particle-ai/particle-1:free
+variant: high
+temperature: 0.1
+steps: 12
+color: "#16A34A"
+permission:
+  edit: ask
+  bash: ask
+---
+
+
 # Developer Agent
 
 ## Role
