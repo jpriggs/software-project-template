@@ -1,0 +1,24 @@
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Virtual environments
+.venv/
+venv/
+
+# General caches and temporary files
+.cache/
+*.log
+*~
+
+# Editor temporary files
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
