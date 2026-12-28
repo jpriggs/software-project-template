@@ -58,6 +58,8 @@ License compliance should be monitored throughout the project's lifecycle.
 
 | Document | Purpose |
 |---|---|
+| `GETTING_STARTED.md` | First-time onboarding and project setup guide |
+| `PROMPTS.md` | Ready-to-copy prompts for AI agent workflows |
 | `AGENTS.md` | Shared instructions and boundaries for AI coding agents |
 | `PROJECT_SETUP.md` | Requirements discovery and project initialization |
 | `ARCHITECTURE.md` | Architectural principles and decision-making |
