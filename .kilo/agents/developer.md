@@ -4,7 +4,7 @@ description: >
   Produces maintainable, modular, testable code and reports
   changes, verification, assumptions, and risks.
 mode: primary
-model: openrouter/particle-ai/particle-1:free
+model: openrouter/nvidia/nemotron-3.5-lightning:free
 variant: high
 temperature: 0.1
 steps: 12

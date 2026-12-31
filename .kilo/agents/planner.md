@@ -5,6 +5,7 @@ description: >
   plans. Read-only; delegates no decisions requiring human approval.
 mode: subagent
 model: google/gemini-3.5-flash-lite
+variant: high
 temperature: 0.2
 steps: 8
 color: "#3B82F6"

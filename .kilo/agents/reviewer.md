@@ -5,6 +5,7 @@ description: >
   architectural consistency, and licensing risks. Read-only.
 mode: subagent
 model: openrouter/recursive/flint-v1.1:free
+variant: high
 temperature: 0.1
 steps: 8
 color: "#D97706"
